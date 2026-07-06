@@ -1,0 +1,280 @@
+﻿python : c:\Users\ADMIN\Desktop\card\src\evaluate.py:110: UserWarning: FigureCanvasAgg is non-interactive, and thus 
+cannot be shown
+At line:1 char:1
++ python -E "C:\Users\ADMIN\.gemini\antigravity-ide\brain\59351912-f4aa ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (c:\Users\ADMIN\...cannot be shown:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  plt.show()
+c:\Users\ADMIN\Desktop\card\src\evaluate.py:140: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to 
+`hue` and set `legend=False` for the same effect.
+
+  sns.barplot(
+c:\Users\ADMIN\Desktop\card\src\evaluate.py:140: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to 
+`hue` and set `legend=False` for the same effect.
+
+  sns.barplot(
+c:\Users\ADMIN\Desktop\card\src\evaluate.py:156: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be 
+shown
+  plt.show()
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 1 ΓÇö Environment Setup
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Python: 3.10.11
+  Γ£à Python 3.8+
+  Γ£à pandas importable
+  Γ£à numpy importable
+  Γ£à sklearn importable
+  Γ£à matplotlib importable
+  Γ£à seaborn importable
+  Γ£à imblearn importable
+  Γ£à joblib importable
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 2 ΓÇö Dataset Verification
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à dataset/creditcard.csv exists
+Loading data from c:\Users\ADMIN\Desktop\card\dataset\creditcard.csv...
+No header row detected in CSV. Reading without header and assigning default column names...
+Column name validation passed successfully.
+Dataset successfully loaded. Shape: (284807, 31)
+  Γ£à All 31 expected columns present
+  Γ£à Shape is (284807, 31)
+  Γ£à No parsing errors
+  Γ£à All columns numeric
+  Γ£à Zero missing values
+  Duplicate rows detected: 1081
+  Γ£à Duplicates detected and will be removed
+  Class distribution ΓÇö Genuine: 284,315  Fraud: 492
+  Fraud ratio: 0.1727%
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 5 ΓÇö Data Preprocessing
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+--- Data Cleaning ---
+Total missing values in the dataset: 0
+No missing values found.
+Total duplicate records found: 1081
+Removing duplicate records...
+Shape after removing duplicates: (283726, 31)
+  Γ£à Duplicates removed
+
+--- Feature Scaling ---
+Features 'Amount' and 'Time' successfully scaled.
+  Γ£à scaled_amount column created
+  Γ£à scaled_time column created
+  Γ£à Original Time column dropped
+  Γ£à Original Amount column dropped
+
+--- Data Splitting ---
+Training set shape: X_train=(226980, 30), y_train=(226980,)
+Testing set shape: X_test=(56746, 30), y_test=(56746,)
+  Γ£à Stratified split (class ratio diff < 0.001)
+  Training samples: 226,980  |  Test samples: 56,746
+
+--- Handling Class Imbalance (SMOTE) ---
+Original class distribution in training: [226602    378]
+Resampled class distribution in training: [226602 226602]
+  Before SMOTE ΓÇö Genuine: 226,602  Fraud: 378
+  After SMOTE  ΓÇö Genuine: 226,602  Fraud: 226,602
+  Γ£à SMOTE balanced classes
+  Γ£à Test set untouched (same size)
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 6 ΓÇö Model Training
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+Training Logistic Regression Model...
+Logistic Regression Model trained.
+  Γ£à Logistic Regression trained
+      ΓööΓöÇ Training time: 2.09s
+Training Decision Tree Model...
+Decision Tree Model trained.
+  Γ£à Decision Tree trained
+      ΓööΓöÇ Training time: 18.37s
+Training Random Forest Model (this may take a short moment)...
+Random Forest Model trained.
+  Γ£à Random Forest trained
+      ΓööΓöÇ Training time: 79.47s
+Training K-Nearest Neighbors Model...
+Training data size (453204) is large. Subsampling to 10000 samples for KNN to ensure fast training/inference...
+K-Nearest Neighbors Model trained.
+  Γ£à K-Nearest Neighbors trained
+      ΓööΓöÇ Training time: 0.19s
+Training Support Vector Machine (SVM) Model...
+Training data size (453204) is large. Subsampling to 10000 samples for SVM to ensure fast training...
+Support Vector Machine Model trained.
+  Γ£à Support Vector Machine trained
+      ΓööΓöÇ Training time: 3.92s
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 7 ΓÇö Model Evaluation & Outputs
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+Evaluating Model: Logistic Regression...
+  Logistic Regression: Acc=0.9737 | P=0.0531 | R=0.8737 | F1=0.1002 | AUC=0.9619
+
+Evaluating Model: Decision Tree...
+  Decision Tree: Acc=0.9842 | P=0.0788 | R=0.7895 | F1=0.1433 | AUC=0.8349
+
+Evaluating Model: Random Forest...
+  Random Forest: Acc=0.9990 | P=0.6786 | R=0.8000 | F1=0.7343 | AUC=0.9782
+
+Evaluating Model: K-Nearest Neighbors...
+  K-Nearest Neighbors: Acc=0.9750 | P=0.0557 | R=0.8737 | F1=0.1048 | AUC=0.9448
+
+Evaluating Model: Support Vector Machine...
+  Support Vector Machine: Acc=0.9848 | P=0.0883 | R=0.8632 | F1=0.1602 | AUC=0.9752
+All confusion matrices plotted and saved to c:\Users\ADMIN\Desktop\card\outputs\confusion_matrix.png
+  Γ£à outputs/confusion_matrix.png saved
+Comparative table saved to c:\Users\ADMIN\Desktop\card\outputs\model_comparison.csv
+  Γ£à outputs/model_comparison.csv saved
+
+  ≡ƒÅå Best Model: Random Forest
+Comprehensive report exported to c:\Users\ADMIN\Desktop\card\outputs\evaluation_report.txt
+  Γ£à outputs/evaluation_report.txt saved
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 8 ΓÇö Feature Importance
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+Feature importance plots saved to c:\Users\ADMIN\Desktop\card\outputs\feature_importance.png
+  Γ£à outputs/feature_importance.png saved
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 9 ΓÇö Model Serialization
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à models/fraud_detection_model.pkl saved
+  Γ£à Model reloads without error
+  Γ£à Loaded model can predict on X_test
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 10 ΓÇö Prediction Module (src/predict.py)
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+Model package loaded successfully from c:\Users\ADMIN\Desktop\card\models\fraud_detection_model.pkl.
+  Γ£à Single prediction returns dict
+  Γ£à Predicted Class key present
+  Γ£à Prediction Probability key present
+  Γ£à Human-readable Label present
+  Single result ΓåÆ {'Predicted Class': 0, 'Prediction Probability': 0.010253666766248943, 'Human-readable Label': 'Genuine'}
+  Γ£à Batch prediction returns DataFrame
+  Γ£à Batch Predicted_Class column present
+  Γ£à Batch Prediction_Probability column present
+  Γ£à Batch 3 rows predicted
+  Batch preview:
+   Predicted_Class  Prediction_Probability Human_readable_Label
+0                0                0.010254              Genuine
+1                0                0.010254              Genuine
+2                0                0.010254              Genuine
+  Γ£à Invalid input raises TypeError
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Phase 11 ΓÇö Output File Verification
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à models/fraud_detection_model.pkl exists and non-empty
+      ΓööΓöÇ fraud_detection_model.pkl: 6,454,513 bytes
+  Γ£à outputs/confusion_matrix.png exists and non-empty
+      ΓööΓöÇ confusion_matrix.png: 280,687 bytes
+  Γ£à outputs/correlation_heatmap.png exists and non-empty
+      ΓööΓöÇ correlation_heatmap.png: 192,025 bytes
+  Γ£à outputs/feature_importance.png exists and non-empty
+      ΓööΓöÇ feature_importance.png: 135,998 bytes
+  Γ£à outputs/model_comparison.csv exists and non-empty
+      ΓööΓöÇ model_comparison.csv: 605 bytes
+  Γ£à outputs/evaluation_report.txt exists and non-empty
+      ΓööΓöÇ evaluation_report.txt: 4,761 bytes
+
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  FRAUDSHIELD AI ΓÇö EXECUTION & VALIDATION REPORT
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+Γ£à PASSED CHECKS (50):
+  Γ£à Python 3.8+
+  Γ£à pandas importable
+  Γ£à numpy importable
+  Γ£à sklearn importable
+  Γ£à matplotlib importable
+  Γ£à seaborn importable
+  Γ£à imblearn importable
+  Γ£à joblib importable
+  Γ£à dataset/creditcard.csv exists
+  Γ£à All 31 expected columns present
+  Γ£à Shape is (284807, 31)
+  Γ£à No parsing errors
+  Γ£à All columns numeric
+  Γ£à Zero missing values
+  Γ£à Duplicates detected and will be removed
+  Γ£à Duplicates removed
+  Γ£à scaled_amount column created
+  Γ£à scaled_time column created
+  Γ£à Original Time column dropped
+  Γ£à Original Amount column dropped
+  Γ£à Stratified split (class ratio diff < 0.001)
+  Γ£à SMOTE balanced classes
+  Γ£à Test set untouched (same size)
+  Γ£à Logistic Regression trained
+  Γ£à Decision Tree trained
+  Γ£à Random Forest trained
+  Γ£à K-Nearest Neighbors trained
+  Γ£à Support Vector Machine trained
+  Γ£à outputs/confusion_matrix.png saved
+  Γ£à outputs/model_comparison.csv saved
+  Γ£à outputs/evaluation_report.txt saved
+  Γ£à outputs/feature_importance.png saved
+  Γ£à models/fraud_detection_model.pkl saved
+  Γ£à Model reloads without error
+  Γ£à Loaded model can predict on X_test
+  Γ£à Single prediction returns dict
+  Γ£à Predicted Class key present
+  Γ£à Prediction Probability key present
+  Γ£à Human-readable Label present
+  Γ£à Batch prediction returns DataFrame
+  Γ£à Batch Predicted_Class column present
+  Γ£à Batch Prediction_Probability column present
+  Γ£à Batch 3 rows predicted
+  Γ£à Invalid input raises TypeError
+  Γ£à models/fraud_detection_model.pkl exists and non-empty
+  Γ£à outputs/confusion_matrix.png exists and non-empty
+  Γ£à outputs/correlation_heatmap.png exists and non-empty
+  Γ£à outputs/feature_importance.png exists and non-empty
+  Γ£à outputs/model_comparison.csv exists and non-empty
+  Γ£à outputs/evaluation_report.txt exists and non-empty
+
+Γ¥î FAILED CHECKS: None
+
+≡ƒôê PERFORMANCE SUMMARY:
+  Best Model : Random Forest
+  Accuracy   : 0.9990  (99.90%)
+  Precision  : 0.6786  (67.86%)
+  Recall     : 0.8000  (80.00%)
+  F1-Score   : 0.7343  (73.43%)
+  ROC-AUC    : 0.9782  (97.82%)
+
+≡ƒôé FILES GENERATED:
+  outputs\confusion_matrix.png                      280,687 bytes
+  outputs\model_comparison.csv                          605 bytes
+  outputs\evaluation_report.txt                       4,761 bytes
+  outputs\feature_importance.png                    135,998 bytes
+  models\fraud_detection_model.pkl                6,454,513 bytes
+
+ΓÅ▒  RUNTIME SUMMARY:
+  Total execution time         : 141.7s  (2.4 min)
+  Dataset load time            : 1.38s
+  Preprocessing + SMOTE        : 4.49s
+  Model training (combined)    : 104.04s
+  Models trained               : 5
+  Training samples (post-SMOTE): 453,204
+  Test samples                 : 56,746
+  Output files generated       : 5
+
+Γ£à SUCCESS: The project executed successfully from start to finish.
+   All preprocessing steps are correct, all 5 models trained without errors,
+   outputs were generated, the model was serialized and verified,
+   and the prediction module works for both single and batch inputs.
+   The project is ready for GitHub and AI/ML internship portfolio use.
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
